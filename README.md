@@ -27,3 +27,4 @@ Only complaints with a written narrative are used (65,646 after removing duplica
 Split: 70% train, 15% validation, 15% test, stratified by product.
 Naive Bayes, Logistic Regression and Linear SVM are compared on validation macro F1.
 Linear SVM was chosen: test accuracy 86%, macro F1 74%.
+https://complaint-nlp-project-lp57cnauxpowvkuiy8lzaz.streamlit.app/
